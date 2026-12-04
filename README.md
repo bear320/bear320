@@ -46,6 +46,6 @@
 <a target="_blank" href="undefined@aaabear320" style="display: inline-block;"><img src="https://img.shields.io/badge/medium-logo?style=for-the-badge&logo=medium&logoColor=white&color=black" alt="medium" /></a></p>
 
 ## 📊 GitHub Stats
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=bear320&show_icons=true&locale=en" alt="bear320" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=bear320&" alt="bear320" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=bear320&show_icons=true&locale=en&layout=compact" alt="bear320" /></p>
+<p><img align="center" src="https://github-readme-stats-fast.vercel.app/api?username=bear320&amp;show_icons=true&amp;locale=en" alt="bear320 的 GitHub 統計" /></p>
+<p><img align="center" src="https://github-readme-stats-fast.vercel.app/api/streak?username=bear320" alt="bear320 的 GitHub 連續貢獻紀錄" /></p>
+<p><img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=bear320&amp;locale=en&amp;layout=compact" alt="bear320 最常使用的程式語言" /></p>
